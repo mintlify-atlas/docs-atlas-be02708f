@@ -1,0 +1,144 @@
+{
+  "projectType": "saas",
+  "projectName": "ScoreSaber Reloaded",
+  "projectDescription": "A comprehensive platform to view Beat Saber scores, player statistics, rankings, and performance analytics",
+  "theme": "palm",
+  "primaryColor": "#3B82F6",
+  "lightColor": "#60A5FA",
+  "darkColor": "#2563EB",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "features"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/player-profiles",
+              "features/score-tracking",
+              "features/rankings",
+              "features/leaderboards",
+              "features/medals",
+              "features/playlists",
+              "features/live-scores",
+              "features/overlay-builder"
+            ]
+          },
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/using-the-platform",
+              "guides/viewing-scores",
+              "guides/understanding-statistics",
+              "guides/creating-playlists",
+              "guides/setting-up-overlay"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/overview",
+              "self-hosting/prerequisites",
+              "self-hosting/installation",
+              "self-hosting/configuration",
+              "self-hosting/deployment"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/rate-limits"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/endpoints/player",
+              "api/endpoints/scores",
+              "api/endpoints/leaderboard",
+              "api/endpoints/rankings",
+              "api/endpoints/playlist",
+              "api/endpoints/beatleader",
+              "api/endpoints/beatsaver"
+            ]
+          },
+          {
+            "group": "WebSocket",
+            "pages": [
+              "api/websocket/overview",
+              "api/websocket/live-scores",
+              "api/websocket/beatsaver-events"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture",
+              "development/monorepo-structure",
+              "development/backend",
+              "development/frontend",
+              "development/common-library"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/setup",
+              "development/running-locally",
+              "development/code-style"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Player profile tracking with detailed statistics",
+    "Real-time score monitoring and notifications",
+    "Global and country rankings",
+    "Leaderboard browsing with filtering",
+    "Medal system for achievements",
+    "Playlist creation and management",
+    "Live score feed",
+    "Customizable overlay builder for streaming",
+    "Integration with ScoreSaber, BeatLeader, and BeatSaver",
+    "Discord bot integration",
+    "Performance analytics and historical tracking"
+  ],
+  "publicApiSurface": [
+    "GET /player/:id - Get player profile",
+    "GET /player/:id/scores - Get player scores",
+    "GET /player/:id/ranking - Get player rankings",
+    "GET /scores/top - Get top scores",
+    "GET /scores/live - Get live scores",
+    "GET /leaderboard/:id - Get leaderboard details",
+    "GET /ranking/:page - Get global rankings",
+    "GET /playlist/:id - Get playlist",
+    "POST /playlist - Create playlist",
+    "GET /beatleader/player/:id - Get BeatLeader player data",
+    "GET /beatsaver/map/:hash - Get BeatSaver map data",
+    "WebSocket /ws/scores - Live score updates",
+    "WebSocket /ws/beatsaver - BeatSaver map updates"
+  ]
+}
